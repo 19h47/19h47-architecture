@@ -39,7 +39,7 @@ $letters-spacings: 50;
 ### Development
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 ### Production
@@ -47,13 +47,13 @@ npm run dev
 Autoprefixer and compressed
 
 ```bash
-npm run prod
+pnpm prod
 ```
 
 ### Server
 
 ```bash
-npm run start
+pnpm start
 ```
 
 ## References
