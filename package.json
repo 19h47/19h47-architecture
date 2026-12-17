@@ -10,7 +10,7 @@
 	"author": "Jérémy Levron <jeremylevron@19h47.fr> (https://19h47.fr)",
 	"main": "src/index.js",
 	"scripts": {
-		"deploy": "./bin/deploy",
+		"release": "pnpm prod && pnpm publish",
 		"dev": "./bin/development",
 		"prod": "./bin/production",
 		"start": "./bin/server"
@@ -37,5 +37,6 @@
 		"webpack-manifest-plugin": "^5.0.0",
 		"webpack-merge": "^5.8.0",
 		"webpack-notifier": "^1.15.0"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }
